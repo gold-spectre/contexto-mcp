@@ -1,0 +1,19 @@
+{
+  "name": "contexto-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MCP de contexto de Proventio: comparte la carpeta contexto/ de cada proyecto con Claude, ChatGPT y Gemini.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}
