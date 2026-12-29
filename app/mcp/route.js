@@ -2,6 +2,7 @@
 
 import { verificar } from "../../lib/firma.js";
 import { base, json, opciones, CORS } from "../../lib/http.js";
+import { iconos } from "../../lib/logo.js";
 import { HERRAMIENTAS, INSTRUCCIONES, llamarHerramienta } from "../../lib/herramientas.js";
 
 export const dynamic = "force-dynamic";
@@ -45,9 +46,7 @@ async function atender(m, b) {
           title: "Contexto Proventio",
           version: "1.1.0",
           websiteUrl: "https://www.theprovent.io",
-          icons: [
-            { src: `${b}/icon-192.png`, mimeType: "image/png", sizes: ["192x192"] },
-          ],
+          icons: iconos(b),
         },
         instructions: INSTRUCCIONES,
       });

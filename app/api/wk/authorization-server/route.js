@@ -1,4 +1,5 @@
 import { base, json, opciones } from "../../../../lib/http.js";
+import { LOGO_GOOGLE } from "../../../../lib/logo.js";
 
 export const dynamic = "force-dynamic";
 
@@ -15,6 +16,7 @@ export function GET(req) {
     code_challenge_methods_supported: ["S256"],
     token_endpoint_auth_methods_supported: ["none", "client_secret_post", "client_secret_basic"],
     scopes_supported: ["contexto"],
+    logo_uri: LOGO_GOOGLE,
   });
 }
 

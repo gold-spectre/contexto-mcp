@@ -1,4 +1,5 @@
 import { base, json, opciones } from "../../../../lib/http.js";
+import { LOGO_GOOGLE } from "../../../../lib/logo.js";
 
 export const dynamic = "force-dynamic";
 
@@ -10,6 +11,7 @@ export function GET(req) {
     scopes_supported: ["contexto"],
     bearer_methods_supported: ["header"],
     resource_name: "Contexto Proventio",
+    logo_uri: LOGO_GOOGLE,
   });
 }
 
